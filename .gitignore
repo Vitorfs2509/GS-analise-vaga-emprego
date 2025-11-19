@@ -1,0 +1,16 @@
+# venv
+.venv/
+# Cache Python
+__pycache__/
+*.pyc
+# Streamlit
+.streamlit/
+# VS Code
+.vscode/
+# Sistema / OS
+.DS_Store
+Thumbs.db
+# Banco local
+db/biaschecker.db
+# Env
+frontend/.env
